@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Unbounded:wght@200..900&display=swap"
+        rel="stylesheet">
+    <title>Álbum de fotos</title>
+    <link rel="shortcut icon" href="imagens/11341462.png">
+    <style>
+        .galeria {
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+            gap:30px;
+            padding:20px;
+        }
+
+        .foto-card {
+            background:white;
+            border:2px solid #D4AF37;
+            border-radius:15px;
+            overflow:hidden;
+            transition:.3s;
+            text-align:center;
+        }
+
+        .foto-card:hover {
+            transform:scale(1.03);
+        }
+
+        .foto-card img {
+            width:100%;
+            height:230px;
+            object-fit:cover;
+        }
+
+        .foto-card h3 {
+            padding:15px;
+            margin:0;
+            color:#0B3C5D;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="main">
+        <!-- informações do candidato -->
+        <section class="infos">
+            <a href="index.html"><h1>Quatinaldo Jr</h1></a>
+        </section>
+        <!-- fim informações -->
+
+        <!-- menu da página -->
+        <section>
+            <nav>
+                <ul>
+                    <li><a href="historia.html"> <i class="fa-solid fa-angles-left"></i> Minha história</a></li>
+                    <li><a href="propostas.html">Minhas propostas</a></li>
+                    <li><a href="agenda.html">Agenda</a></li>
+                    <li class="ativo"><a href="album.html">Álbum de fotos</a></li>
+                    <li><a href="jingle.html">Jingle <i class="fa-solid fa-angles-right"></i> </a></li>
+
+
+
+                </ul>
+            </nav>
+            <!-- fim menu -->
+        </section>
+
+        <!-- parte principal -->
+       <section class="infoPrincipal">
+
+    <section class="galeria">
+
+        <div class="foto-card">
+            <img src="imagens/WhatsApp Image 2026-07-01 at 23.54.10 (1).jpeg">
+
+            <h3>
+                <i class="fa-solid fa-chevron-right"></i>
+                Comício na Boca Maldita em Curitiba
+            </h3>
+        </div>
+
+        <div class="foto-card">
+            <img src="imagens/WhatsApp Image 2026-07-01 at 23.54.10.jpeg">
+
+            <h3>
+                <i class="fa-solid fa-chevron-right"></i>
+                Conversa com apoiadores e Pastel
+            </h3>
+        </div>
+
+        <div class="foto-card">
+            <img src="imagens/WhatsApp Image 2026-07-01 at 23.59.42.jpeg">
+
+            <h3>
+                <i class="fa-solid fa-chevron-right"></i>
+                Ampliação de recursos para a saúde pública
+            </h3>
+        </div>
+
+        <div class="foto-card">
+            <img src="imagens/WhatsApp Image 2026-07-02 at 00.12.10.jpeg" alt="Meu partido">
+
+            <h3>
+                <i class="fa-solid fa-chevron-right"></i>
+                Olho no Olho com a Agricultura Familiar
+            </h3>
+        </div>
+        
+        <div class="foto-card">
+            <img src="imagens/WhatsApp Image 2026-07-02 at 23.36.47.jpeg">
+
+            <h3>
+                <i class="fa-solid fa-chevron-right"></i>
+                Café com microempreendores
+            </h3>
+        </div>
+
+        <div class="foto-card">
+            <img src="imagens/WhatsApp Image 2026-07-02 at 23.30.52.jpeg">
+
+            <h3>
+                <i class="fa-solid fa-chevron-right"></i>
+                Posicionamento para imprensa
+            </h3>
+        </div>
+
+        
+
+    </section>
+
+</section>
+    </main>
+    <!-- rodape -->
+    <section>
+        <footer>
+            <img src="imagens/Gemini_Generated_Image_sv7t1usv7t1usv7t.png" class="slogan">
+            <a href="contato.html" class="contato"><i class="fa-solid fa-user"></i> Contato</a>
+            <a href="https://play.google.com/store/apps/details?id=com.whatsapp&hl=pt" target="_blank"
+                class="whatsapp"><i class="fa-brands fa-whatsapp"></i> Whatsapp </a>
+            <a href="https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F%3Flocale%3Des_LA"
+                target="_blank" class="facebook"><i class="fa-brands fa-facebook"></i> Facebook </a>
+            <a href="https://youtu.be/f8OxfzbnzCc?si=_4CNGs5Kr0-Hh-gk" target="_blank" class="youtube"><i
+                    class="fa-brands fa-youtube"></i> Youtube </a>
+            <a href="https://www.instagram.com/quati_oficial/" target="_blank" class="instagram"><i
+                    class="fa-brands fa-instagram"></i></i> Instagram </a>
+            <img src="imagens/Gemini_Generated_Image_jfjcbqjfjcbqjfjc-removebg-preview.png" height="150px"
+                class="partido">
+
+        </footer>
+        <!-- fim rodape -->
+    </section>
+</body>
+
+</html>
